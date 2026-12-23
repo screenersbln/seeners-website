@@ -59,11 +59,18 @@ blockquote{grid-column:1/-1;margin:14px 0 0}cite{display:block;margin-top:4px;fo
 .nights{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin:36px 0}
 .nights div{border-top:2px solid;padding-top:16px}
 .nights b{display:block;font:400 clamp(44px,6vw,76px)/1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.set{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,5vw,72px);align-items:center}
+.set h3{font-size:clamp(34px,4vw,48px);margin-bottom:16px}.set p+p{margin-top:16px}
+.live img{display:block;width:100%;height:auto;border-radius:4px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(20px,3vw,40px);margin-top:clamp(40px,5vw,64px)}
+.people img{aspect-ratio:1;object-fit:cover;object-position:50% 30%;margin-bottom:20px}
+.people p{margin-top:12px}
+.dance{margin-top:36px}
 dl{margin:0;display:grid;grid-template-columns:minmax(90px,auto) 1fr;gap:16px 32px}
 dt{color:var(--pink);font-weight:600}dd{margin:0}
 footer{background:#2C2C2B;padding:40px max(5vw,20px)}
-@media(max-width:820px){.hero .in,.split{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.nights{grid-template-columns:minmax(0,1fr)}.artists li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.hero .in,.split,.set{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.nights,.people{grid-template-columns:minmax(0,1fr)}.artists li{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -108,8 +115,29 @@ footer{background:#2C2C2B;padding:40px max(5vw,20px)}
 <div><b>22 January</b>Friday<br>Live performance, 4–10 pm</div>
 <div><b>29 January</b>Friday<br>Live performance, 4–10 pm</div>
 </div>
-<p class="lead">Jessica Kert plays sound, Ana Rome works with analogue visuals and Noomi Aldinger dances. The set is improvised: Noomi’s movement shapes both the music and the image.</p>
-<p style="margin-top:16px"><a href="https://www.instagram.com/jessyandthechords/">@jessyandthechords</a>, <a href="https://www.instagram.com/patches.av/">@patches.av</a>, <a href="https://www.instagram.com/noomi.amelie/">@noomi.amelie</a></p>
+<div class="set">
+<div>
+<h3>Seen Sounds Live</h3>
+<p class="lead">Jessica Kert (modular synthesis), Ana Rome aka patches.av (analogue video art) and Noomi Aldinger (contemporary dance) meet in a fully improvised, real-time performance.</p>
+<p>The stage stands in the middle of the room, so the space itself becomes part of a living feedback loop. Compact motion sensors on Noomi’s body translate movement directly into control voltage, which shapes both the modular sound and the analogue visuals as you watch.</p>
+</div>
+<img src="img/live-visuals.jpg" width="1086" height="724" loading="lazy" alt="Synthesizers on a dark stage behind sheer curtains, with pink and violet analogue video projected across the wall">
+</div>
+<div class="people">
+<article>
+<img src="img/jessica-kert.jpg" width="900" height="900" loading="lazy" alt="Jessica Kert leaning on a large modular synthesizer at night">
+<h3>Jessica Kert</h3>
+<a href="https://www.instagram.com/jessyandthechords/">@jessyandthechords</a>
+<p>The Berlin-based modular synth artist, live performer and educator crafts tactile, psychedelic and hypnotic electronic music rooted in raw analogue energy. With releases on Detroit Underground, Modulisme and Atmophile Electronics, she has played live at Berlin Atonal, Ars Electronica, MENT and Superbooth. Alongside her work at SchneidersLaden, she champions FLINTA* empowerment through international modular workshops and lectures at Popakademie Mannheim and UdK Berlin.</p>
+</article>
+<article>
+<img src="img/ana-rome.jpg" width="900" height="1196" loading="lazy" alt="Ana Rome smiling while patching cables on a modular video synthesizer">
+<h3>Ana Rome</h3>
+<a href="https://www.instagram.com/patches.av/">@patches.av</a>
+<p>patches.av (Clockwork Voltage, SI/DE) is a Ljubljana-born, Berlin-based visual artist focusing on analogue video synthesis. With a visual synthesizer, feedback loops and manipulated video signals, she creates immersive, dream-like visuals in real time that explore the unpredictable creative potential of analogue media.</p>
+</article>
+</div>
+<p class="dance">Dance: Noomi Aldinger, <a href="https://www.instagram.com/noomi.amelie/">@noomi.amelie</a></p>
 </div></section>
 
 <section class="band" id="visit"><div class="in split">
